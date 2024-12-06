@@ -12,6 +12,11 @@ TODO: document device interface
 
 ## SCPI
 TODO: document SCPI usage in the program
+This software uses a relatively low amount of the available SCPI commands on the DAQ. Most notably the command 'READ?' is used to get the current measurement from the instrument.
+
+To send a SCPI command to the DAQ, a connection is required.
+
+More on the SCPI commands can be found in the programming guide linked at the bottom of this page under Helpful Links 
 
 ## Helpful Links
 NOTE: To view/download these manuals, you have to give an email address
